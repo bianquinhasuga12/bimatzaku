@@ -1,5 +1,6 @@
-def calculadora():
-    print("\n--- Calculadora ---")
+# O CÓDIGO É UM MENU QUE APRESENTA 2 FUNÇÕES E A OPÇÃO DE SAIR
+def calculadora(): # funçaõ e nome da função
+    print("\n--- Calculadora ---") 
     print("Operações: +  -  *  /")
     op = input("Digite a operação: ")
     try:
